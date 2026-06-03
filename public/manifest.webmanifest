@@ -1,0 +1,9 @@
+{
+  "name": "El Baratazo Minimarket POS",
+  "short_name": "Baratazo POS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#15803d",
+  "icons": []
+}
